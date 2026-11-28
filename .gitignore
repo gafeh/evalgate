@@ -12,3 +12,4 @@ build/
 .vscode/
 .vercel
 .env*
+node_modules/
